@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MarketPulse | Stock Market Analysis</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-home">
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">MarketPulse</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="register.html">Register</a>
+        <a href="login.html">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Smarter market tracking for beginners</span>
+          <h1>Analyze stocks, watch trends, and build confidence with live market data.</h1>
+          <p class="hero-copy">MarketPulse is a lightweight stock market dashboard built with PHP, MySQL, JavaScript, and a free stock API. Create an account, search stock symbols, and keep a simple watchlist in one responsive app.</p>
+          <div class="hero-actions">
+            <a href="register.html" class="btn btn-primary">Create Account</a>
+            <a href="login.html" class="btn btn-secondary">Login</a>
+          </div>
+          <div class="stats-row">
+            <div class="stat-card">
+              <strong>Live Quotes</strong>
+              <span>Search symbols like AAPL, TSLA, MSFT</span>
+            </div>
+            <div class="stat-card">
+              <strong>Simple Charts</strong>
+              <span>Visualize recent closing prices instantly</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="feature-panel glass-card">
+          <div class="feature-chip">Today&apos;s workflow</div>
+          <ul class="feature-list">
+            <li>Create your account securely with hashed passwords</li>
+            <li>Login and open your personal dashboard</li>
+            <li>Search stock symbols and view price details</li>
+            <li>Track favorites in a browser-based watchlist</li>
+          </ul>
+          <div class="market-preview">
+            <div>
+              <span>Symbol</span>
+              <strong>AAPL</strong>
+            </div>
+            <div>
+              <span>Price</span>
+              <strong>$189.84</strong>
+            </div>
+            <div>
+              <span>Change</span>
+              <strong class="positive">+1.42%</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="info-section">
+      <div class="container cards-grid">
+        <article class="info-card glass-card">
+          <h2>Responsive by default</h2>
+          <p>The layout adapts cleanly across mobile, tablet, and desktop screens using modern CSS grid and flexible UI cards.</p>
+        </article>
+        <article class="info-card glass-card">
+          <h2>Beginner-friendly backend</h2>
+          <p>Authentication uses PHP sessions, `password_hash()`, and `password_verify()` with a simple MySQL connection for XAMPP.</p>
+        </article>
+        <article class="info-card glass-card">
+          <h2>Live search experience</h2>
+          <p>Use JavaScript to call the stock API, show current price data, handle invalid symbols, and render a chart with Chart.js.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>Built for learning stock market app development with HTML, CSS, JavaScript, PHP, and MySQL.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
